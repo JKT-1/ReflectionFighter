@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a94bbf7bc2c1b147be7b1e268aa9910, type: 3}
+  m_Name: PlayerSettings
+  m_EditorClassIdentifier: 
+  datas:
+  - Title: Knight
+    Id: 100
+    Description: 
+    HP: 10
+    MaxHP: 10
+    EnemyType: 0
+    Prefab: {fileID: 0}
+    DefaultAbilityIds: 
+    UsableAbilityIds: 
+    Attack: 3
+    Defense: 0
+    Score: 0
+    DropExp: 0
+    AbilityTime: 0
+    DropItem: {fileID: 0}
+    AttackActivationTime: 0.3
+    ChargeRate: 3
+    MaxCharge: 6
+    DecayRate: 2
+    AttackCoolTime: 0.5
+    Lv: 1
+    Exp: 0
+    NeedExp: 10
+    BonusPoint: 0
+    prefabPath: Prefabs/Player/Knight

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55a6ccabdee5be24e8699d8273b1a928, type: 3}
+  m_Name: BlockSettings
+  m_EditorClassIdentifier: 
+  data:
+  - Title: block
+    Id: 0
+    Description: 
+    HP: 0
+    MaxHP: 0
+    Prefab: {fileID: 6513128296148570976, guid: ef2ae05cf7d19914f91e79084a14e424, type: 3}
+    BlockType: 0
+    DamageRateBonus: 0.03
+    Score: 10
+  - Title: slimeblock
+    Id: 1
+    Description: 
+    HP: 1
+    MaxHP: 1
+    Prefab: {fileID: 1700922302039534332, guid: 095ffe0047f1c9c48b698b7358f8fed9, type: 3}
+    BlockType: 0
+    DamageRateBonus: 0.03
+    Score: 5
+  - Title: wallblock
+    Id: 2
+    Description: 
+    HP: 1
+    MaxHP: 1
+    Prefab: {fileID: 1857659829147691117, guid: b37ee2e977f8dbb458446d0c9c79fe1c, type: 3}
+    BlockType: 0
+    DamageRateBonus: 0
+    Score: 1

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 5bdfdf09c91525342a034f10141adb76
+labels:
+- Font
+- Sprite
+- Material
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 113583
+  packageName: Pixel Effects
+  packageVersion: 1.0
+  assetPath: Assets/PixelMobs/Visual/Font/SuperWhite.fontsettings
+  uploadId: 238529
