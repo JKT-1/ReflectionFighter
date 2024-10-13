@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1b93825cddd3edd48af35c4625e01ecc
+timeCreated: 1458248775
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 113583
+  packageName: Pixel Effects
+  packageVersion: 1.0
+  assetPath: Assets/PixelMobs/Scene/Intro.unity
+  uploadId: 238529

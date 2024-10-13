@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21cbf910c4ad3574ab5e0a58476ac773, type: 3}
+  m_Name: CharacterSettings
+  m_EditorClassIdentifier: 
+  datas:
+  - Title: blueslime
+    Id: 200
+    Description: 
+    HP: 5
+    MaxHP: 5
+    EnemyType: 1
+    Prefab: {fileID: 4148969462500785937, guid: db86fdbf39bc0a44ab338fe365bda191, type: 3}
+    DefaultAbilityIds: 00000000
+    UsableAbilityIds: 00000000
+    Attack: 0
+    Defense: 0
+    MoveInterval: 3
+    MoveDistance: 3
+    Score: 30
+    DropExp: 1
+    AbilityTime: 0
+    DropItem: {fileID: 0}
+  - Title: redslime
+    Id: 201
+    Description: 
+    HP: 7
+    MaxHP: 7
+    EnemyType: 1
+    Prefab: {fileID: 6910259540029521345, guid: 69711e93a18f7264aae56b2c8534bd9b, type: 3}
+    DefaultAbilityIds: 01000000
+    UsableAbilityIds: 01000000
+    Attack: 3
+    Defense: 0
+    MoveInterval: 3
+    MoveDistance: 3
+    Score: 30
+    DropExp: 2
+    AbilityTime: 0
+    DropItem: {fileID: 0}
